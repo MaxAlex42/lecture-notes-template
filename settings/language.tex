@@ -1,0 +1,6 @@
+\usepackage[english,ngerman]{babel}
+\newcommand{\documentlanguage}{english}
+\AtBeginDocument{\selectlanguage{\documentlanguage}}
+
+\newcommand{\en}[1]{\begin{otherlanguage*}{english}#1\end{otherlanguage*}}
+\newcommand{\de}[1]{\begin{otherlanguage*}{ngerman}#1\end{otherlanguage*}}

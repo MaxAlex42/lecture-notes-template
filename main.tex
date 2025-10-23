@@ -1,0 +1,61 @@
+\documentclass[11pt,a4paper]{article}
+
+\input{settings/packages}
+\input{settings/language}
+\input{settings/glossary}
+\input{settings/bibliography}
+\input{settings/math-theorems}
+\input{settings/listings}
+\input{settings/tables}
+\input{settings/layout}
+
+% metadata
+\newcommand{\lecturetitle}{<Lecture Title Here>}
+\newcommand{\university}{<University / Course>}
+\author{<Your Name>}
+\title{\lecturetitle}
+\date{\today}
+
+\input{contents/glossary_entries}
+
+\begin{document}
+	\maketitle
+	\vspace{-0.75em}
+	\noindent\textbf{\iflanguage{ngerman}{Universit\"at}{University}:}~\university\\
+	\textbf{\iflanguage{ngerman}{Erstellt am}{Created on}:}~\today
+	
+	\tableofcontents
+	
+	\section{Overview}
+	Use \verb+\section+ / \verb+\subsection+. \en{Inline English} and \de{eingestreutes Deutsch} are both easy.
+	Here’s a glossary hit: \gls{exampleterm}.
+	
+	\subsection{A booktabs table}
+	\begin{table}[ht]
+		\centering
+		\caption{Example Table}
+		\label{tab:example}
+		\begin{tabular}{@{} l S @{}}
+			\toprule
+			{Header 1} & {Header 2} \\
+			\midrule
+			Row 1 & 1.23 \\
+			Row 2 & 45.6 \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	\listoftables
+	\listoffigures
+	
+	\section{Worked Example}
+	\begin{align}
+		\int_0^1 x^2\,dx &= \left.\frac{x^3}{3}\right\rvert_{0}^{1} = \frac{1}{3}.\\
+		\sum_{k=1}^{n} k &= \frac{n(n+1)}{2}.
+	\end{align}
+	
+	\printbibliography
+	\appendix
+	\section{Further Notes}
+	\printglossaries
+\end{document}
